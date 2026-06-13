@@ -1,0 +1,16 @@
+{
+    "name": "toster-script",
+    "version": "1.0.0",
+    "description": "",
+    "license": "ISC",
+    "author": "",
+    "type": "commonjs",
+    "main": "index.js",
+    "scripts": {
+        "build": "tsc && PKG_CACHE_PATH=.pkg-cache pkg dist/index.js --targets node18-linux-x64 --output ../toster",
+        "run": "node dist/index.js"
+    },
+    "devDependencies": {
+        "@types/node": "^25.6.0"
+    }
+}
